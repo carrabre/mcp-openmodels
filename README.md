@@ -6,8 +6,8 @@ The [OpenModels MCP catalog](https://openmodels.run/mcp) uses this community-mai
 
 | Metric | Count |
 |--------|-------|
-| Servers | 247 |
-| Tools declared by servers | 602 |
+| Servers | 248 |
+| Tools declared by servers | 606 |
 | Categories | 11 |
 | Transport types | 3 (stdio, sse, http-streaming) |
 
@@ -53,6 +53,7 @@ mcp/
 │   ├── jupyter.yaml
 │   ├── kubernetes.yaml
 │   ├── linear.yaml
+│   ├── maeve-social.yaml
 │   ├── memory.yaml
 │   ├── mongodb.yaml
 │   ├── neon.yaml
@@ -194,6 +195,7 @@ See the [`servers/`](servers/) directory for the complete registry.
 | [Jupyter](servers/jupyter.yaml) | Development | Datalayer | stdio |
 | [Kubernetes](servers/kubernetes.yaml) | DevOps | Marc Nuri | stdio, http-streaming |
 | [Linear](servers/linear.yaml) | Productivity | Linear | stdio |
+| [Maeve Social MCP](servers/maeve-social.yaml) | Productivity | Maeve Social | http-streaming |
 | [Memory](servers/memory.yaml) | AI | Anthropic | stdio |
 | [MongoDB](servers/mongodb.yaml) | Database | MongoDB | stdio, http-streaming |
 | [Neon](servers/neon.yaml) | Database | Neon | stdio |
