@@ -6,12 +6,12 @@ The [OpenModels MCP catalog](https://openmodels.run/mcp) uses this community-mai
 
 | Metric | Count |
 |--------|-------|
-| Servers | 248 |
-| Tools declared by servers | 606 |
+| Servers | 249 |
+| Tools declared by servers | 611 |
 | Categories | 11 |
 | Transport types | 3 (stdio, sse, http-streaming) |
 
-Counts verified on December 29, 2026. [Live statistics](https://api.openmodels.run/api/v1/mcp/stats) · [Browse the catalog](https://openmodels.run/mcp)
+Counts verified on December 30, 2026. [Live statistics](https://api.openmodels.run/api/v1/mcp/stats) · [Browse the catalog](https://openmodels.run/mcp)
 
 ## What is this?
 
@@ -29,6 +29,7 @@ This registry catalogs MCP servers that extend AI agents with tools, resources, 
 mcp/
 ├── servers/                 # One YAML file per MCP server
 │   ├── _template.yaml      # Template for contributors
+│   ├── apimaster-mcp.yaml
 │   ├── arxiv.yaml
 │   ├── aws-docs.yaml
 │   ├── blockvectra.yaml
@@ -108,6 +109,8 @@ Or explore the YAML files directly in the [`servers/`](servers/) directory.
 
 Open a server's page and choose your client to see the connection instructions. For example, [Docsy](https://openmodels.run/mcp/docsy) and [Improvado](https://openmodels.run/mcp/improvado-mcp) use Streamable HTTP and OAuth. For Improvado, use your workspace's sign-in domain and keep the endpoint path.
 
+[APIMaster MCP](https://openmodels.run/mcp/apimaster-mcp) runs locally over stdio. Its five read-only tools list models and retrieve existing results, task status, and receipts. The OpenModels configuration sets `APIMASTER_ENABLE_GENERATION` to `"0"` to keep paid generation disabled.
+
 ### Add a new server
 
 1. Fork this repository
@@ -171,6 +174,7 @@ See the [`servers/`](servers/) directory for the complete registry.
 
 | Server | Category | Author | Transport |
 |--------|----------|--------|-----------|
+| [APIMaster MCP (local read-only mode)](servers/apimaster-mcp.yaml) | AI | APIMaster | stdio |
 | [ArXiv](servers/arxiv.yaml) | Research | Joe Blazick | stdio, http-streaming |
 | [AWS Docs](servers/aws-docs.yaml) | Cloud | AWS | stdio |
 | [BlockVectra](servers/blockvectra.yaml) | Development | BlockVectra | http-streaming |
