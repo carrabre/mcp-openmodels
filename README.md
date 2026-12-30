@@ -6,8 +6,8 @@ The [OpenModels MCP catalog](https://openmodels.run/mcp) uses this community-mai
 
 | Metric | Count |
 |--------|-------|
-| Servers | 249 |
-| Tools declared by servers | 611 |
+| Servers | 250 |
+| Tools declared by servers | 624 |
 | Categories | 11 |
 | Transport types | 3 (stdio, sse, http-streaming) |
 
@@ -29,6 +29,7 @@ This registry catalogs MCP servers that extend AI agents with tools, resources, 
 mcp/
 ├── servers/                 # One YAML file per MCP server
 │   ├── _template.yaml      # Template for contributors
+│   ├── altworthy.yaml
 │   ├── apimaster-mcp.yaml
 │   ├── arxiv.yaml
 │   ├── aws-docs.yaml
@@ -109,6 +110,8 @@ Or explore the YAML files directly in the [`servers/`](servers/) directory.
 
 Open a server's page and choose your client to see the connection instructions. For example, [Docsy](https://openmodels.run/mcp/docsy) and [Improvado](https://openmodels.run/mcp/improvado-mcp) use Streamable HTTP and OAuth. For Improvado, use your workspace's sign-in domain and keep the endpoint path.
 
+[Altworthy](https://openmodels.run/mcp/altworthy) offers 10 public lookups over Streamable HTTP. You can compare apps and check who owns them without an account or API key. Three more tools require OAuth to submit a product, check its status, or suggest a correction.
+
 [APIMaster MCP](https://openmodels.run/mcp/apimaster-mcp) runs locally over stdio. Its five read-only tools list models and retrieve existing results, task status, and receipts. The OpenModels configuration sets `APIMASTER_ENABLE_GENERATION` to `"0"` to keep paid generation disabled.
 
 ### Add a new server
@@ -174,6 +177,7 @@ See the [`servers/`](servers/) directory for the complete registry.
 
 | Server | Category | Author | Transport |
 |--------|----------|--------|-----------|
+| [Altworthy](servers/altworthy.yaml) | Research | Robert Keus | http-streaming |
 | [APIMaster MCP (local read-only mode)](servers/apimaster-mcp.yaml) | AI | APIMaster | stdio |
 | [ArXiv](servers/arxiv.yaml) | Research | Joe Blazick | stdio, http-streaming |
 | [AWS Docs](servers/aws-docs.yaml) | Cloud | AWS | stdio |
